@@ -1,0 +1,10 @@
+# Tapşırıq materialları (müəllimin faylları)
+task_files/
+
+# Skriptlərin özünün yaratdığı fayllar
+data/rejected/
+__pycache__/
+*.pyc
+
+# Şəxsi qeydlər
+NOTES.md
