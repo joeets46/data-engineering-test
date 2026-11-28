@@ -5,6 +5,3 @@ task_files/
 data/rejected/
 __pycache__/
 *.pyc
-
-# Şəxsi qeydlər
-NOTES.md
